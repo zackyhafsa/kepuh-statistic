@@ -285,15 +285,3 @@ kepuh-statistic/
 3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to branch (`git push origin feature/AmazingFeature`)
 5. Open Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 📞 Support
-
-Jika Anda mengalami masalah atau memiliki pertanyaan:
-
--   Buka [Issue](https://github.com/wildanzm/kepuh-statistic/issues) di GitHub
--   Email: [your-email@example.com]
--   Documentation: [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
